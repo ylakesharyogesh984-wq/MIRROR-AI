@@ -1,0 +1,11 @@
+# Exclude local secrets and heavy generated directories from EAS Build archive
+.env
+.env.local
+.env.*.local
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.log

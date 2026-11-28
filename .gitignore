@@ -1,0 +1,51 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Python / Backend
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+backend/data/*.db
+backend/data/*.db-shm
+backend/data/*.db-wal
+*.sqlite
+*.sqlite3
+
+# Node / Expo / Frontend
+frontend/node_modules/
+frontend/.expo/
+frontend/.expo-shared/
+frontend/dist/
+frontend/web-build/
+frontend/android/
+frontend/ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Runtime PIDs & Logs
+.pids/
+logs/
+*.log
+
+# Local database files
+backend/data/
